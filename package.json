@@ -22,6 +22,7 @@
   "homepage": "https://github.com/ibobrova/medusa-playwright-framework#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.4",
     "typescript": "^7.0.2"
   }
 }
